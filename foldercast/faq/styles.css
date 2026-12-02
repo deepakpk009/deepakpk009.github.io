@@ -1,23 +1,20 @@
-body {
-    font-family: Arial, sans-serif;
-}
-
+html, body { background: transparent; }
+body { font-family: Arial, sans-serif; margin: 0; padding: 12px; color: #152a4a; }
+#faq-container { max-width: 1100px; margin: 0 auto; }
 .faq-item {
-    border-bottom: 1px solid #ddd;
-    padding: 10px;
-    cursor: pointer;
+    margin: 0 0 12px; padding: 0;
+    border: 1px solid rgba(44, 75, 122, .2); border-radius: 12px;
+    background: rgba(255, 255, 255, .5); overflow: hidden;
 }
-
-.faq-item:hover {
-    background-color: #f9f9f9;
-}
-
+.faq-item:focus-within { border-color: #7c3aed; background: #f5f0ff; }
 .faq-title {
-    font-weight: bold;
+    display: block; width: 100%; box-sizing: border-box; border: 0;
+    background: transparent; color: inherit; font: inherit; font-weight: bold;
+    text-align: start; cursor: pointer; position: relative;
+    padding: 16px 48px 16px 20px; line-height: 1.4; border-radius: 10px;
 }
-
-.faq-content {
-    display: none;
-    padding: 10px;
-    font-weight: normal;
-}
+.faq-title::after { content: '+'; position: absolute; right: 18px; top: 16px; }
+.faq-title[aria-expanded="true"]::after { content: '−'; }
+.faq-title:focus { outline: none; background: #7c3aed; color: white; }
+.faq-content { padding: 16px 20px 20px; line-height: 1.55; color: #152a4a; }
+.faq-content[hidden] { display: none; }

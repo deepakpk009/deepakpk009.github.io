@@ -4,22 +4,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>FolderCast for Roku TV | Your Media, No Media Server Required</title>
-  <meta name="description" content="Browse photos, videos and music from your phone, tablet or PC on Roku TV. No media server software or companion app—just your browser and local Wi-Fi.">
-  <meta name="keywords" content="FolderCast, Roku media browser, Roku media player without server, Roku no Plex server alternative, Roku photo viewer, Roku music player, Roku local video player, browse PC folders on Roku, phone photos on Roku TV, Roku Wi-Fi media sharing, Roku photo slideshow, Roku folder browser, Roku subtitles">
+  <title>FolderCast for Roku &amp; Android TV | Your Media on TV</title>
+  <meta name="description" content="Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. No separate media server or sender app. Amazon Appstore version coming soon.">
+  <meta name="keywords" content="FolderCast, Roku, Google TV, Android TV, Google Play, Amazon Appstore coming soon, TV media player, browser media sharing, photo slideshow, folder music player, local video playback, TV subtitles, no media server">
   <meta name="author" content="Deepak PK">
   <meta name="theme-color" content="#FF8758">
   <link rel="canonical" href="https://deepakpk.com/foldercast/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://deepakpk.com/foldercast/">
-  <meta property="og:title" content="FolderCast | Your Media on Roku. No Server Setup.">
-  <meta property="og:description" content="Your photos, music and compatible videos on Roku TV. Choose folders in your browser—no media server or companion app to install.">
+  <meta property="og:title" content="FolderCast | Your Media on TV. No Server Setup.">
+  <meta property="og:description" content="Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. No separate media server or sender app. Amazon Appstore version coming soon.">
   <meta property="og:image" content="images/app_icon.png">
   <meta property="og:site_name" content="Deepak PK">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://deepakpk.com/foldercast/">
-  <meta name="twitter:title" content="FolderCast | Your Media on Roku. No Server Setup.">
-  <meta name="twitter:description" content="Your photos, music and compatible videos on Roku TV. Choose folders in your browser—no media server or companion app to install.">
+  <meta name="twitter:title" content="FolderCast | Your Media on TV. No Server Setup.">
+  <meta name="twitter:description" content="Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. No separate media server or sender app. Amazon Appstore version coming soon.">
   <meta name="twitter:image" content="images/app_icon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="images/app_icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="images/app_icon.png">
@@ -34,7 +34,7 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "FolderCast",
-  "operatingSystem": "Roku OS",
+  "operatingSystem": "Roku OS, Android TV, Google TV",
   "applicationCategory": "MultimediaApplication",
   "offers": {
     "@type": "Offer",
@@ -50,7 +50,7 @@
     "@type": "Organization",
     "name": "Deepak PK"
   },
-  "description": "Browse photos, videos and music from your phone, tablet or PC on Roku TV. No media server software or companion app—just your browser and local Wi-Fi.",
+  "description": "Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. No separate media server or sender app. Amazon Appstore version coming soon.",
   "screenshot": [
     "images/screenshots/ss001.jpg",
     "images/screenshots/ss002.jpg",
@@ -73,10 +73,18 @@
   "mainEntity": [
     {
       "@type": "Question",
+      "name": "Which TV platforms can I use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choose the Roku app for Roku devices or the Google Play app for Google TV / Android TV. The Amazon Appstore version is coming soon; its download link will be added here when available. Phones, tablets and computers act as sharing devices through a compatible browser."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Do I need a media server like Plex or Jellyfin?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. FolderCast does not require you to install or configure separate media-server software. Open the connection page in a compatible browser on your phone, tablet or computer and select what you want to share. Keep that browser device available while using its media on Roku."
+        "text": "No. FolderCast does not require you to install or configure separate media-server software. Open the connection page in a compatible browser on your phone, tablet or computer and select what you want to share. Keep that browser page open and its device awake and reachable while using its media on TV."
       }
     },
     {
@@ -89,10 +97,10 @@
     },
     {
       "@type": "Question",
-      "name": "How do I connect FolderCast to my Roku TV?",
+      "name": "How do I connect FolderCast to my TV?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Open FolderCast on Roku, scan the QR code or enter the displayed address in a browser on your phone, tablet or computer, then select files or folders to browse on TV."
+        "text": "Open FolderCast on your TV, scan the QR code or enter the displayed address in a compatible browser on your phone, tablet or computer, then select files or folders. Use the same trusted local network; guest-network isolation can prevent connection. Folder selection depends on your browser and device."
       }
     },
     {
@@ -108,7 +116,7 @@
       "name": "Does FolderCast work without internet?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Local media sharing uses your private Wi-Fi network and does not require a FolderCast cloud library or account. Your Roku and sharing device must be on the same local network. Internet access may still be required for installation, subscriptions or Roku account services."
+        "text": "Local media sharing uses your local network and does not require a FolderCast cloud library or login. Your TV and sharing device must be able to reach each other. Keep the sharing page open and its device available. Internet access may still be required for installation, purchases, entitlement checks, hosted help and other online services."
       }
     },
     {
@@ -116,7 +124,31 @@
       "name": "Is FolderCast free?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You can try FolderCast for free with access to the first 5 subfolders and first 20 playable media files in each folder, in displayed filename order. A Roku-billed subscription unlocks full eligible browsing."
+        "text": "FolderCast includes limited free access. On Google TV / Android TV, the first 5 folders and first 20 playable media entries in each listing scope are accessible in filename order. Photos, videos and music share the same 20-entry allowance; loading more pages does not reset it. Subtitles have a separate 20-minute elapsed-time allowance after becoming available in a player session. Where store subscriptions are available, upgrading removes these app-level limits. Check your platform’s in-app offer for its current limits, plans and prices; do not assume a purchase transfers between stores."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which media and subtitle formats can I share?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Playback depends on the sharing browser, TV and file codec. On Google TV / Android TV, recognized files include JPG/PNG/WebP photos, MP4/MOV/MKV videos and MP3/M4A/FLAC audio, but a recognized extension does not guarantee playback. Share SRT, VTT or TTML subtitle files alongside the video. Embedded subtitles and alternate audio depend on the media and player; support can differ on Roku."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What extra viewing controls are available on Google TV / Android TV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use photo zoom, pan, 90-degree rotation and screen-width or screen-height fitting. Run a slideshow with a 2–10 second delay. Videos offer seeking, manual rotation and resume when eligible progress exists for the same shared source. The TV interface and browser sharing page cover 16 languages."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does FolderCast mirror my screen or keep a permanent copy on the TV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "FolderCast plays selected personal media shared through your browser. It does not mirror your screen or cast arbitrary websites. Keep the sharing page open and its files available; this workflow does not import a permanent media library onto the TV. Removing a share does not delete the originals."
       }
     }
   ]
@@ -151,14 +183,23 @@
         <div class="hero-content" >
           <div class="hero-left">
             <img src="images/app_icon.png" alt="FolderCast App Icon" class="app-icon-hero">
-            <h1>Your Media. On Roku. No Server Setup.</h1>
-            <p>Browse photos, music and compatible videos from your phone, tablet or computer on the big screen. Just open your browser, choose your files or folders, and enjoy them on Roku over local Wi-Fi. No media server software or companion app required.</p>
+            <h1>Your Media. On TV. No Server Setup.</h1>
+            <p>Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. Open a compatible browser, choose your files or folders, and enjoy them on the big screen over your local network. No separate media-server software or sender app required. Amazon Appstore version coming soon.</p>
             
     <div class="download-buttons">
       
           <a href="https://my.roku.com/account/add?channel=foldercast" class="download-btn primary" target="_blank" rel="noopener">
             
             Get Roku App
+          </a>
+        
+          <a href="https://play.google.com/store/apps/details?id=com.deepakpk.foldercast" class="download-btn primary" target="_blank" rel="noopener">
+            
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"/>
+    </svg>
+  
+            Get it on Google Play
           </a>
         
     </div>
@@ -178,7 +219,7 @@
                     
                       <div class="stat">
                         <span class="stat-value">Your folders</span>
-                        <span class="stat-label">Multiple devices, one Roku library</span>
+                        <span class="stat-label">Multiple sharing devices, one TV library</span>
                       </div>
                     
                   </div>
@@ -262,20 +303,20 @@
           
             <div class="step">
               <div class="step-number">1</div>
-              <h3>Open FolderCast on Roku</h3>
+              <h3>Open FolderCast on Your TV</h3>
               <p>Launch FolderCast to see the connection QR code and browser address.</p>
             </div>
           
             <div class="step">
               <div class="step-number">2</div>
               <h3>Choose Media in Your Browser</h3>
-              <p>On the same Wi-Fi, scan the code or enter the address on your phone, tablet or computer. Select files or folders.</p>
+              <p>On the same trusted local network, scan the code or enter the address on your phone, tablet or computer. Select files or folders in a compatible browser.</p>
             </div>
           
             <div class="step">
               <div class="step-number">3</div>
               <h3>Enjoy It on the Big Screen</h3>
-              <p>Browse your chosen folders and play photos, music or compatible videos using the Roku remote.</p>
+              <p>Keep the sharing page open and its device awake. Browse your chosen folders and play photos, music or compatible videos with your TV remote.</p>
             </div>
           
         </div>
@@ -291,37 +332,43 @@
               <div class="feature-card">
                 <span class="feature-icon">📱</span>
                 <h3>A Browser Is All You Need</h3>
-                <ul><li>Scan the QR code or enter the address shown on Roku</li><li>Choose media in your existing phone, tablet or computer browser—no companion app</li></ul>
+                <ul><li>Scan the QR code or enter the address shown on your TV</li><li>Choose files or folders in a compatible phone, tablet or computer browser; folder selection depends on browser support</li></ul>
               </div>
             
               <div class="feature-card">
                 <span class="feature-icon">📁</span>
                 <h3>Your Folders. Not Another Library.</h3>
-                <ul><li>Browse the folder structure you already know</li><li>Add multiple folders and connect multiple devices</li></ul>
+                <ul><li>Browse shared roots and nested folders with your TV remote</li><li>Add multiple folders and connect multiple sharing browsers</li></ul>
               </div>
             
               <div class="feature-card">
                 <span class="feature-icon">🖼️</span>
                 <h3>Photos Worth a Bigger Screen</h3>
-                <ul><li>View photos full screen with zoom, pan and rotation</li><li>Start a slideshow and adjust its pace</li></ul>
+                <ul><li>View compatible photos full screen with zoom, pan and rotation</li><li>Start a slideshow with pause/play and adjustable timing</li></ul>
               </div>
             
               <div class="feature-card">
                 <span class="feature-icon">🎵</span>
                 <h3>Press Play on Your Music</h3>
-                <ul><li>Enjoy folder playlists, available artwork and track details</li><li>Skip, shuffle and repeat with your Roku remote</li></ul>
+                <ul><li>Enjoy folder playlists, available artwork and track details</li><li>Skip tracks, shuffle and repeat with your TV remote</li></ul>
               </div>
             
               <div class="feature-card">
                 <span class="feature-icon">🎬</span>
                 <h3>Movie Night, Made Simple</h3>
-                <ul><li>Play compatible videos with seeking and recent-position resume</li><li>Choose supported subtitles or alternate audio tracks when available</li></ul>
+                <ul><li>Play compatible videos with seeking and resume when saved progress is available</li><li>Choose supported subtitles or alternate audio tracks when available; format support varies by platform</li></ul>
               </div>
             
               <div class="feature-card">
                 <span class="feature-icon">🔒</span>
                 <h3>You Decide What Appears</h3>
-                <ul><li>Share only the files and folders you select over local Wi-Fi</li><li>Remove shares or clear temporary viewing data without deleting originals</li></ul>
+                <ul><li>Share only the files and folders you select over a trusted local network</li><li>Remove shares or clear temporary viewing data without deleting originals</li></ul>
+              </div>
+            
+              <div class="feature-card">
+                <span class="feature-icon">📺</span>
+                <h3>Made for the TV Remote</h3>
+                <ul><li>Browse and control playback with D-pad, OK and Back</li><li>Google TV / Android TV interface and sharing page available in 16 languages</li></ul>
               </div>
             
         </div>
@@ -355,7 +402,7 @@
             <div class="use-case">
               <div class="use-case-icon">💻</div>
               <h3>One Screen, Many Devices</h3>
-              <p>Browse selected folders from more than one phone, tablet or computer in a single Roku-friendly view.</p>
+              <p>Browse selected folders from more than one phone, tablet or computer in a single TV-friendly view.</p>
             </div>
           
         </div>
@@ -370,11 +417,21 @@
           
             <div class="faq-item">
               <div class="faq-question">
+                <span>Which TV platforms can I use?</span>
+                <span class="faq-toggle">+</span>
+              </div>
+              <div class="faq-answer">
+                <p>Choose the Roku app for Roku devices or the Google Play app for Google TV / Android TV. The Amazon Appstore version is coming soon; its download link will be added here when available. Phones, tablets and computers act as sharing devices through a compatible browser.</p>
+              </div>
+            </div>
+          
+            <div class="faq-item">
+              <div class="faq-question">
                 <span>Do I need a media server like Plex or Jellyfin?</span>
                 <span class="faq-toggle">+</span>
               </div>
               <div class="faq-answer">
-                <p>No. FolderCast does not require you to install or configure separate media-server software. Open the connection page in a compatible browser on your phone, tablet or computer and select what you want to share. Keep that browser device available while using its media on Roku.</p>
+                <p>No. FolderCast does not require you to install or configure separate media-server software. Open the connection page in a compatible browser on your phone, tablet or computer and select what you want to share. Keep that browser page open and its device awake and reachable while using its media on TV.</p>
               </div>
             </div>
           
@@ -390,11 +447,11 @@
           
             <div class="faq-item">
               <div class="faq-question">
-                <span>How do I connect FolderCast to my Roku TV?</span>
+                <span>How do I connect FolderCast to my TV?</span>
                 <span class="faq-toggle">+</span>
               </div>
               <div class="faq-answer">
-                <p>Open FolderCast on Roku, scan the QR code or enter the displayed address in a browser on your phone, tablet or computer, then select files or folders to browse on TV.</p>
+                <p>Open FolderCast on your TV, scan the QR code or enter the displayed address in a compatible browser on your phone, tablet or computer, then select files or folders. Use the same trusted local network; guest-network isolation can prevent connection. Folder selection depends on your browser and device.</p>
               </div>
             </div>
           
@@ -414,7 +471,7 @@
                 <span class="faq-toggle">+</span>
               </div>
               <div class="faq-answer">
-                <p>Local media sharing uses your private Wi-Fi network and does not require a FolderCast cloud library or account. Your Roku and sharing device must be on the same local network. Internet access may still be required for installation, subscriptions or Roku account services.</p>
+                <p>Local media sharing uses your local network and does not require a FolderCast cloud library or login. Your TV and sharing device must be able to reach each other. Keep the sharing page open and its device available. Internet access may still be required for installation, purchases, entitlement checks, hosted help and other online services.</p>
               </div>
             </div>
           
@@ -424,7 +481,37 @@
                 <span class="faq-toggle">+</span>
               </div>
               <div class="faq-answer">
-                <p>You can try FolderCast for free with access to the first 5 subfolders and first 20 playable media files in each folder, in displayed filename order. A Roku-billed subscription unlocks full eligible browsing.</p>
+                <p>FolderCast includes limited free access. On Google TV / Android TV, the first 5 folders and first 20 playable media entries in each listing scope are accessible in filename order. Photos, videos and music share the same 20-entry allowance; loading more pages does not reset it. Subtitles have a separate 20-minute elapsed-time allowance after becoming available in a player session. Where store subscriptions are available, upgrading removes these app-level limits. Check your platform’s in-app offer for its current limits, plans and prices; do not assume a purchase transfers between stores.</p>
+              </div>
+            </div>
+          
+            <div class="faq-item">
+              <div class="faq-question">
+                <span>Which media and subtitle formats can I share?</span>
+                <span class="faq-toggle">+</span>
+              </div>
+              <div class="faq-answer">
+                <p>Playback depends on the sharing browser, TV and file codec. On Google TV / Android TV, recognized files include JPG/PNG/WebP photos, MP4/MOV/MKV videos and MP3/M4A/FLAC audio, but a recognized extension does not guarantee playback. Share SRT, VTT or TTML subtitle files alongside the video. Embedded subtitles and alternate audio depend on the media and player; support can differ on Roku.</p>
+              </div>
+            </div>
+          
+            <div class="faq-item">
+              <div class="faq-question">
+                <span>What extra viewing controls are available on Google TV / Android TV?</span>
+                <span class="faq-toggle">+</span>
+              </div>
+              <div class="faq-answer">
+                <p>Use photo zoom, pan, 90-degree rotation and screen-width or screen-height fitting. Run a slideshow with a 2–10 second delay. Videos offer seeking, manual rotation and resume when eligible progress exists for the same shared source. The TV interface and browser sharing page cover 16 languages.</p>
+              </div>
+            </div>
+          
+            <div class="faq-item">
+              <div class="faq-question">
+                <span>Does FolderCast mirror my screen or keep a permanent copy on the TV?</span>
+                <span class="faq-toggle">+</span>
+              </div>
+              <div class="faq-answer">
+                <p>FolderCast plays selected personal media shared through your browser. It does not mirror your screen or cast arbitrary websites. Keep the sharing page open and its files available; this workflow does not import a permanent media library onto the TV. Removing a share does not delete the originals.</p>
               </div>
             </div>
           
@@ -437,8 +524,26 @@
       <div class="container">
         <div class="cta-content">
           <h2>Your Folders Deserve the Big Screen</h2>
-          <p>No media server to configure. No companion app to install. Choose your media in a browser and enjoy it on Roku over your local Wi-Fi.</p>
+          <p>Choose FolderCast for Roku or get the Google TV / Android TV app on Google Play. Share selected media from your browser over your local network. Amazon Appstore version coming soon.</p>
           
+    <div class="download-buttons">
+      
+          <a href="https://my.roku.com/account/add?channel=foldercast" class="download-btn primary" target="_blank" rel="noopener">
+            
+            Get Roku App
+          </a>
+        
+          <a href="https://play.google.com/store/apps/details?id=com.deepakpk.foldercast" class="download-btn primary" target="_blank" rel="noopener">
+            
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"/>
+    </svg>
+  
+            Get it on Google Play
+          </a>
+        
+    </div>
+  
         </div>
       </div>
     </section>
@@ -453,7 +558,7 @@
                     <span class="footer-logo-text">FolderCast</span>
                   </div>
 
-            <p>FolderCast brings your chosen photos, music and compatible videos from a phone, tablet or computer to Roku TV—without separate media-server software or a companion app.</p>
+            <p>FolderCast brings your chosen photos, music and compatible videos from a browser to Roku or Google TV / Android TV, without separate media-server software or a sender app. Amazon Appstore version coming soon.</p>
             
       <div class="social-links">
         
@@ -472,7 +577,7 @@
           
           <div class="footer-section">
             <h3>Quick Links</h3>
-            <a href="#faq" target="_self">FAQ</a><a href="roku/terms.html" target="_self">Terms &amp; Conditions</a><a href="roku/privacy.html" target="_self">Privacy Policy</a>
+            <a href="#faq" target="_self">FAQ</a><a href="terms.html" target="_self">Google Play Terms &amp; Conditions</a><a href="privacy.html" target="_self">Google Play Privacy Policy</a><a href="roku/terms.html" target="_self">Roku Terms &amp; Conditions</a><a href="roku/privacy.html" target="_self">Roku Privacy Policy</a>
             
           </div>
         

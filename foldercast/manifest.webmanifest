@@ -1,7 +1,7 @@
 {
   "name": "FolderCast",
   "short_name": "FolderCast",
-  "description": "Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. No separate media server or sender app. Amazon Appstore version coming soon.",
+  "description": "Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. No separate media server or sender app. Also available on the Amazon Appstore.",
   "start_url": "/foldercast/",
   "scope": "/foldercast/",
   "display": "standalone",

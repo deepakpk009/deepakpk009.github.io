@@ -1,16 +1,16 @@
 {
   "meta": {
     "lang": "en",
-    "title": "FolderCast for Roku & Android TV | Your Media on TV",
-    "description": "Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. No separate media server or sender app. Amazon Appstore version coming soon.",
-    "keywords": "FolderCast, Roku, Google TV, Android TV, Google Play, Amazon Appstore coming soon, TV media player, browser media sharing, photo slideshow, folder music player, local video playback, TV subtitles, no media server",
+    "title": "FolderCast for Roku, Android TV & Amazon Appstore | Your Media on TV",
+    "description": "Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. No separate media server or sender app. Also available on the Amazon Appstore.",
+    "keywords": "FolderCast, Roku, Google TV, Android TV, Google Play, Amazon Appstore, TV media player, browser media sharing, photo slideshow, folder music player, local video playback, TV subtitles, no media server",
     "author": "Deepak PK",
     "canonical": "https://deepakpk.com/foldercast/",
     "og": {
       "type": "website",
       "url": "https://deepakpk.com/foldercast/",
       "title": "FolderCast | Your Media on TV. No Server Setup.",
-      "description": "Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. No separate media server or sender app. Amazon Appstore version coming soon.",
+      "description": "Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. No separate media server or sender app. Also available on the Amazon Appstore.",
       "image": "images/app_icon.png",
       "siteName": "Deepak PK"
     },
@@ -18,7 +18,7 @@
       "card": "summary_large_image",
       "url": "https://deepakpk.com/foldercast/",
       "title": "FolderCast | Your Media on TV. No Server Setup.",
-      "description": "Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. No separate media server or sender app. Amazon Appstore version coming soon.",
+      "description": "Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. No separate media server or sender app. Also available on the Amazon Appstore.",
       "image": "images/app_icon.png"
     },
     "favicons": {
@@ -50,7 +50,7 @@
   "product": {
     "name": "FolderCast",
     "heroTitle": "Your Media. On TV. No Server Setup.",
-    "heroDescription": "Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. Open a compatible browser, choose your files or folders, and enjoy them on the big screen over your local network. No separate media-server software or sender app required. Amazon Appstore version coming soon.",
+    "heroDescription": "Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. Open a compatible browser, choose your files or folders, and enjoy them on the big screen over your local network. No separate media-server software or sender app required. Also available on the Amazon Appstore.",
     "icon": "images/app_icon.png",
     "storeButtons": [
       {
@@ -63,6 +63,12 @@
         "type": "googlePlay",
         "label": "Get it on Google Play",
         "url": "https://play.google.com/store/apps/details?id=com.deepakpk.foldercast",
+        "style": "primary"
+      },
+      {
+        "type": "amazon",
+        "label": "Get it on Amazon Appstore",
+        "url": "https://www.amazon.com/dp/B0HTKD27KX/",
         "style": "primary"
       }
     ],
@@ -171,7 +177,7 @@
       "items": [
         {
           "q": "Which TV platforms can I use?",
-          "a": "Choose the Roku app for Roku devices or the Google Play app for Google TV / Android TV. The Amazon Appstore version is coming soon; its download link will be added here when available. Phones, tablets and computers act as sharing devices through a compatible browser."
+          "a": "Choose the Roku app for Roku devices, the Google Play app for Google TV / Android TV, or the Amazon Appstore app for supported Amazon devices. Phones, tablets and computers act as sharing devices through a compatible browser."
         },
         {
           "q": "Do I need a media server like Plex or Jellyfin?",
@@ -387,7 +393,7 @@
       "items": [
         {
           "q": "Which TV platforms can I use?",
-          "a": "Choose the Roku app for Roku devices or the Google Play app for Google TV / Android TV. The Amazon Appstore version is coming soon; its download link will be added here when available. Phones, tablets and computers act as sharing devices through a compatible browser."
+          "a": "Choose the Roku app for Roku devices, the Google Play app for Google TV / Android TV, or the Amazon Appstore app for supported Amazon devices. Phones, tablets and computers act as sharing devices through a compatible browser."
         },
         {
           "q": "Do I need a media server like Plex or Jellyfin?",
@@ -429,7 +435,7 @@
     },
     "cta": {
       "title": "Your Folders Deserve the Big Screen",
-      "text": "Choose FolderCast for Roku or get the Google TV / Android TV app on Google Play. Share selected media from your browser over your local network. Amazon Appstore version coming soon.",
+      "text": "Get FolderCast from the Roku Store, Google Play, or the Amazon Appstore. Share selected media from your browser over your local network.",
       "buttons": [
         {
           "type": "roku",
@@ -442,6 +448,12 @@
           "label": "Get it on Google Play",
           "url": "https://play.google.com/store/apps/details?id=com.deepakpk.foldercast",
           "style": "primary"
+        },
+        {
+          "type": "amazon",
+          "label": "Get it on Amazon Appstore",
+          "url": "https://www.amazon.com/dp/B0HTKD27KX/",
+          "style": "primary"
         }
       ]
     }
@@ -450,7 +462,7 @@
     "brand": {
       "logo": "images/app_icon.png",
       "name": "FolderCast",
-      "about": "FolderCast brings your chosen photos, music and compatible videos from a browser to Roku or Google TV / Android TV, without separate media-server software or a sender app. Amazon Appstore version coming soon."
+      "about": "FolderCast brings your chosen photos, music and compatible videos from a browser to Roku or Google TV / Android TV, without separate media-server software or a sender app. Also available on the Amazon Appstore."
     },
     "social": [
       {
@@ -548,7 +560,7 @@
         "@type": "Organization",
         "name": "Deepak PK"
       },
-      "description": "Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. No separate media server or sender app. Amazon Appstore version coming soon."
+      "description": "Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. No separate media server or sender app. Also available on the Amazon Appstore."
     },
     "organization": {
       "@context": "https://schema.org",

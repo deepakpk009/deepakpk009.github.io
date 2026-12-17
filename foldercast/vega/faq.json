@@ -1,23 +1,23 @@
 [
   {
     "title": "What is FolderCast?",
-    "content": "FolderCast is a Android TV  app that lets you browse and enjoy photos, videos, and music selected from a phone, tablet, or computer connected to the same Wi-Fi network."
+    "content": "FolderCast is a Fire TV app for Vega OS that lets you browse and enjoy photos, videos, and music selected from a phone, tablet, or computer connected to the same Wi-Fi network."
   },
   {
     "title": "How do I get started?",
-    "content": "Open FolderCast on Android TV , scan the QR code shown on your TV or enter its displayed address in a browser, choose files or folders, then browse and play them using your Android TV  remote."
+    "content": "Open FolderCast on Fire TV and go to Connect. Scan the QR code or enter the displayed address in a browser. Choose Add folder or Add files, then browse and play them using your Fire TV remote."
   },
   {
     "title": "Do I need to install a companion app on my phone or computer?",
     "content": "No. Use a compatible web browser on your phone, tablet, or computer. No separate companion app is required."
   },
   {
-    "title": "Do my Android TV  and phone or computer need to be on the same Wi-Fi?",
-    "content": "Yes. Connect the Android TV  and the device sharing media to the same local Wi-Fi network. Guest networks or network isolation may prevent them from communicating."
+    "title": "Do my Fire TV and phone or computer need to be on the same Wi-Fi?",
+    "content": "Yes. Connect the Fire TV and the device sharing media to the same local Wi-Fi network. Guest networks or network isolation may prevent them from communicating."
   },
   {
     "title": "Do I need an internet connection or a FolderCast account?",
-    "content": "FolderCast is designed for local Wi-Fi sharing and does not require a cloud media library or a separate FolderCast account. Internet access may still be needed for Android TV  installation, purchases, or account services."
+    "content": "FolderCast is designed for local Wi-Fi sharing and does not require a cloud media library or a separate FolderCast account. Internet access may still be needed to install the Fire TV app or open online Help and support."
   },
   {
     "title": "Can I connect by typing an address instead of scanning the QR code?",
@@ -25,7 +25,7 @@
   },
   {
     "title": "Can I share a complete folder instead of selecting files one by one?",
-    "content": "Yes. Choose an entire media folder in the browser, or select individual supported media files."
+    "content": "Yes. Choose an entire media folder in a browser that supports folder selection, or use Add files to select individual media files."
   },
   {
     "title": "Can I share several folders?",
@@ -57,7 +57,7 @@
   },
   {
     "title": "How do I navigate the library?",
-    "content": "Use the Android TV  remote directional buttons to move between items and OK to open them. Use Back to return to the parent folder or previous screen."
+    "content": "Use the Fire TV remote directional buttons to move between items and OK to open them. Use Back to return to the parent folder or previous screen."
   },
   {
     "title": "Can FolderCast browse large folders?",
@@ -65,7 +65,7 @@
   },
   {
     "title": "Which photo formats are recognized?",
-    "content": "FolderCast recognizes JPG/JPEG, PNG, GIF, WebP, BMP, AVIF, HEIC, and HEIF selections. Whether a photo can be displayed depends on your Android TV  device and the file."
+    "content": "FolderCast recognizes JPG/JPEG, PNG, GIF, WebP, BMP, AVIF, HEIC, and HEIF selections. Whether a photo can be displayed depends on the sharing browser and the file."
   },
   {
     "title": "Can I zoom, pan, or rotate photos?",
@@ -73,7 +73,7 @@
   },
   {
     "title": "Can I move between photos without returning to the folder?",
-    "content": "Yes. Use the Android TV  remote to move to the previous or next photo in the same folder."
+    "content": "Yes. Use the Fire TV remote to move to the previous or next photo in the same folder."
   },
   {
     "title": "Does FolderCast have a photo slideshow?",
@@ -81,15 +81,15 @@
   },
   {
     "title": "Can I change slideshow speed or pause it?",
-    "content": "Yes. Adjust the slide duration from 1 to 15 seconds, and press OK to pause or resume."
+    "content": "Yes. Press Up or Down to adjust the slide duration from 2 to 10 seconds, and press OK to pause or resume."
   },
   {
     "title": "Which audio formats are recognized?",
-    "content": "FolderCast recognizes MP3, M4A, AAC, WAV, FLAC, OGG, and WMA selections. Actual playback depends on the Android TV  device and audio encoding."
+    "content": "The browser recognizes MP3, M4A, AAC, WAV, FLAC, OGG, and WMA selections. FolderCast on Vega currently plays MP3 audio files."
   },
   {
     "title": "Does the music player show album artwork and song information?",
-    "content": "Yes. It shows artwork when available, playback progress, track information, and available metadata such as genre, year, format, and bitrate."
+    "content": "Yes. It shows artwork when available, playback progress, and track details such as the title, artist, album, and duration."
   },
   {
     "title": "Can I shuffle or repeat music?",
@@ -101,47 +101,31 @@
   },
   {
     "title": "Which video formats are recognized?",
-    "content": "FolderCast recognizes MP4, M4V, MOV, WebM, MKV, and AVI selections. Playback is not guaranteed for every file: Android TV  model, Android TV  OS, codecs, and the source file determine compatibility."
+    "content": "The browser recognizes MP4, M4V, MOV, WebM, MKV, and AVI selections. FolderCast on Vega currently plays MP4 and MOV. For best compatibility, use H.264 video with AAC audio."
   },
   {
     "title": "Can I pause, replay, or seek through a video?",
-    "content": "Yes. The video player supports play/pause, replay, restart, 10-second forward/backward skips, and press-and-hold seeking."
+    "content": "Yes. The video player supports play/pause, restart, and 10-second forward and backward skips."
   },
   {
     "title": "Will FolderCast remember where I stopped watching?",
-    "content": "For eligible videos, FolderCast saves recent playback positions so you can resume later. Videos watched nearly to the end are treated as completed."
+    "content": "For eligible videos, FolderCast remembers recent playback positions while Browse stays open, so you can resume when you reopen a video. Videos watched nearly to the end are treated as completed."
   },
   {
     "title": "Does FolderCast support subtitles?",
-    "content": "Yes. When supported SRT, VTT, or TTML subtitle files are available alongside a video in the same shared folder, you can select a subtitle or turn subtitles off."
+    "content": "Yes. You can select a subtitle or turn subtitles off when supported SRT, WebVTT, basic TTML, or SBV files are in the same shared folder as the video. Text files with valid WebVTT cues also work."
   },
   {
     "title": "Can I change the audio track in a video?",
-    "content": "Yes, when the video exposes more than one selectable audio track and your Android TV  supports it."
+    "content": "If the Fire TV player exposes multiple selectable tracks, Audio Tracks appears under More. Some videos with multiple tracks may have no track selector on Vega."
   },
   {
     "title": "Why does a recognized media file fail to play?",
-    "content": "A recognized extension does not guarantee playback. The video or audio codec, file condition, Android TV  model, and Android TV  OS can affect compatibility. Try another compatible file or encoding."
+    "content": "A recognized extension does not guarantee playback. The video or audio codec, file condition, Fire TV model, and Fire TV OS can affect compatibility. Try another compatible file or encoding."
   },
   {
     "title": "Is FolderCast free?",
-    "content": "Yes. The free version lets you explore the first 5 subfolders and first 20 playable media files in each folder, in displayed filename order. A subscription unlocks full eligible browsing."
-  },
-  {
-    "title": "What does a subscription unlock?",
-    "content": "A FolderCast subscription removes the free browsing limits for eligible folders and media in your shared selections."
-  },
-  {
-    "title": "What subscription plans are available?",
-    "content": "Monthly, quarterly, and annual plans may be offered. Available plans and current prices appear in Android TV ’s purchase experience."
-  },
-  {
-    "title": "How do I subscribe or restore a purchase?",
-    "content": "Choose Subscribe in FolderCast and follow Android TV ’s purchase steps. Existing entitlements are restored from the Android TV  account after an app restart or reinstall."
-  },
-  {
-    "title": "How do I manage or cancel my subscription?",
-    "content": "When premium access is active, select Manage Subscription in FolderCast for a QR code and Android TV  account instructions. Billing and plan changes are handled by Android TV ."
+    "content": "Yes. The current Vega app has no subscription or paid browsing limits."
   },
   {
     "title": "Does FolderCast upload my media to a cloud library?",
@@ -149,7 +133,7 @@
   },
   {
     "title": "Will removing a share or clearing temporary storage delete my originals?",
-    "content": "No. Removing a share stops showing it in FolderCast, and Clear Temporary Storage removes app-managed previews and temporary viewing data. Neither action deletes your original media."
+    "content": "No. Removing a share stops showing it in FolderCast, and Clear preview cache removes temporary previews from the TV. Neither action deletes your original media."
   },
   {
     "title": "What happens if my phone or computer disconnects?",
@@ -157,22 +141,22 @@
   },
   {
     "title": "Will my shared folders return after restarting FolderCast?",
-    "content": "FolderCast can restore shared selections after a Android TV  app restart when the connected browser still has access to those selections. You may need to reconnect or select files again if browser access has been lost."
+    "content": "Yes, if the sharing tab is still open and can access the original selections. Use Reconnect if prompted. If you closed or refreshed the tab, select the files or folders again."
   },
   {
-    "title": "Why is my phone unable to connect to the Android TV ?",
-    "content": "Check that both devices are on the same Wi-Fi, FolderCast is open on Android TV , and the browser is using the current address shown on TV. Avoid isolated guest networks and retry the connection."
+    "title": "Why is my phone unable to connect to the Fire TV?",
+    "content": "Check that both devices are on the same Wi-Fi, FolderCast is open on Fire TV, and the browser is using the current address shown on TV. Avoid isolated guest networks and retry the connection."
   },
   {
     "title": "Why is a folder empty or a file missing?",
     "content": "FolderCast lists supported media it can access. Check that the folder contains supported files, that browser access remains available, and that the share has not been removed."
   },
   {
-    "title": "What does Clear Temporary Storage do?",
-    "content": "It removes FolderCast’s temporary previews and viewing data. Needed previews are recreated during later browsing; original files remain untouched."
+    "title": "What does Clear preview cache do?",
+    "content": "It removes FolderCast’s temporary previews from the TV. Needed previews are recreated during later browsing. Your original files remain untouched."
   },
   {
     "title": "Where can I get help or send feedback?",
-    "content": "Open Support & Feedback in FolderCast and scan the appropriate QR code for support or feedback. The app also includes Help / FAQ and legal information."
+    "content": "Open Support in FolderCast and scan the appropriate QR code for support or feedback. The app also includes Help and legal information."
   }
 ]

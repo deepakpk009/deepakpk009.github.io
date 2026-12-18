@@ -55,6 +55,9 @@ function buildThemeVars(data) {
     "--color-primary": theme.primary || theme.primaryGreen || "#4CAF50",
     "--color-primary-dark": theme.primaryDark || theme.darkGreen || "#2E7D32",
     "--color-primary-light": theme.primaryLight || theme.lightGreen || "#66BB6A",
+    ...(hasText(theme.primaryButtonText)
+      ? { "--color-primary-button-text": theme.primaryButtonText }
+      : {}),
     "--color-bg-start": theme.bgStart || theme.darkerGreen || "#1B5E20",
     "--color-bg": theme.background || theme.darkBg || "#121212",
     "--color-bg-dark": theme.backgroundDark || theme.black || "#0D0D0D",

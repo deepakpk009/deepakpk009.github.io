@@ -93,7 +93,7 @@ body{
 }
 .download-btn.primary{
   background:var(--color-primary);
-  color:#fff;
+  color:var(--color-primary-button-text,#fff);
   box-shadow:0 4px 20px var(--color-shadow)
 }
 .download-btn.primary:hover{

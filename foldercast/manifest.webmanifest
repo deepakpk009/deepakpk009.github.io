@@ -6,7 +6,7 @@
   "scope": "/foldercast/",
   "display": "standalone",
   "background_color": "#080F22",
-  "theme_color": "#FF8758",
+  "theme_color": "#43D5FF",
   "icons": [
     {
       "src": "images/app_icon.png",

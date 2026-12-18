@@ -113,7 +113,7 @@
   },
   {
     "title": "Does FolderCast support subtitles?",
-    "content": "Yes. You can select a subtitle or turn subtitles off when supported SRT, WebVTT, basic TTML, or SBV files are in the same shared folder as the video. Text files with valid WebVTT cues also work."
+    "content": "Yes. You can select a subtitle or turn subtitles off when supported SRT, WebVTT, basic TTML, or SBV files are in the same shared folder as the video. Text files with valid WebVTT cues also work. On versions with subscriptions enabled, free subtitle playback lasts for the first 20 minutes of a video."
   },
   {
     "title": "Can I change the audio track in a video?",
@@ -125,7 +125,19 @@
   },
   {
     "title": "Is FolderCast free?",
-    "content": "Yes. The current Vega app has no subscription or paid browsing limits."
+    "content": "Yes. On versions with subscriptions enabled, free access includes the first 5 subfolders and the first 20 media files in each listing. Photos, music, and videos count toward the same 20-file limit. Subtitles are available for the first 20 minutes of a video."
+  },
+  {
+    "title": "What does a subscription unlock?",
+    "content": "A FolderCast subscription removes the free limits for browsing eligible folders and playing compatible media. It also lets you use subtitles throughout the video."
+  },
+  {
+    "title": "What subscription plans are available?",
+    "content": "The Subscriptions screen on Fire TV shows the plans and current prices available to you."
+  },
+  {
+    "title": "How do I subscribe or restore a purchase?",
+    "content": "If your version of FolderCast has a Subscriptions menu, open it and choose a plan. You can also select Subscribe Now when you reach a free limit. Follow the Amazon Appstore prompts. To restore an active subscription, use the same Amazon account on your Fire TV, then open Subscriptions and select Restore purchases."
   },
   {
     "title": "Does FolderCast upload my media to a cloud library?",

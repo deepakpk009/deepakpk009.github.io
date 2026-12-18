@@ -1,16 +1,16 @@
 {
   "meta": {
     "lang": "en",
-    "title": "FolderCast for Roku, Android TV & Amazon Appstore | Your Media on TV",
-    "description": "Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. No separate media server or sender app. Also available on the Amazon Appstore.",
-    "keywords": "FolderCast, Roku, Google TV, Android TV, Google Play, Amazon Appstore, TV media player, browser media sharing, photo slideshow, folder music player, local video playback, TV subtitles, no media server",
+    "title": "FolderCast for Android TV, Google TV, Fire TV & Roku",
+    "description": "Play photos, music and videos from your browser on Android TV, Google TV, Amazon Fire TV or Roku. No separate media server or companion app needed.",
+    "keywords": "FolderCast, Android TV, Google TV, Amazon Fire TV, Vega OS, Roku, Google Play, Amazon Appstore, TV media player, local media sharing, photo slideshow, video subtitles",
     "author": "Deepak PK",
     "canonical": "https://deepakpk.com/foldercast/",
     "og": {
       "type": "website",
       "url": "https://deepakpk.com/foldercast/",
       "title": "FolderCast | Your Media on TV. No Server Setup.",
-      "description": "Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. No separate media server or sender app. Also available on the Amazon Appstore.",
+      "description": "Play photos, music and videos from your browser on Android TV, Google TV, Amazon Fire TV or Roku. No separate media server or companion app needed.",
       "image": "images/app_icon.png",
       "siteName": "Deepak PK"
     },
@@ -18,7 +18,7 @@
       "card": "summary_large_image",
       "url": "https://deepakpk.com/foldercast/",
       "title": "FolderCast | Your Media on TV. No Server Setup.",
-      "description": "Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. No separate media server or sender app. Also available on the Amazon Appstore.",
+      "description": "Play photos, music and videos from your browser on Android TV, Google TV, Amazon Fire TV or Roku. No separate media server or companion app needed.",
       "image": "images/app_icon.png"
     },
     "favicons": {
@@ -51,12 +51,12 @@
   "product": {
     "name": "FolderCast",
     "heroTitle": "Your Media. On TV. No Server Setup.",
-    "heroDescription": "Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. Open a compatible browser, choose your files or folders, and enjoy them on the big screen over your local network. No separate media-server software or sender app required. Also available on the Amazon Appstore.",
+    "heroDescription": "Play photos, music and compatible videos on Android TV, Google TV, Amazon Fire TV or Roku. Choose files or folders in a browser on your phone, tablet or computer and play them on your TV over your local network.",
     "icon": "images/app_icon.png",
     "storeButtons": [
       {
         "type": "roku",
-        "label": "Get Roku App",
+        "label": "Get it for Roku",
         "url": "https://my.roku.com/account/add?channel=foldercast",
         "style": "primary"
       },
@@ -68,7 +68,7 @@
       },
       {
         "type": "amazon",
-        "label": "Get it on Amazon Appstore",
+        "label": "Get it for Fire TV",
         "url": "https://www.amazon.com/dp/B0HTKD27KX/",
         "style": "primary"
       }
@@ -88,30 +88,30 @@
       }
     ],
     "features": {
-      "title": "All Your Media. None of the Server Setup.",
+      "title": "Browse and Play Your Media",
       "cards": [
         {
           "icon": "📱",
           "title": "A Browser Is All You Need",
           "bullets": [
             "Scan the QR code or enter the address shown on your TV",
-            "Choose files or folders in a compatible phone, tablet or computer browser; folder selection depends on browser support"
+            "Choose files or folders in a compatible browser on your phone, tablet or computer"
           ]
         },
         {
           "icon": "📁",
-          "title": "Your Folders. Not Another Library.",
+          "title": "Browse Your Own Folders",
           "bullets": [
-            "Browse shared roots and nested folders with your TV remote",
-            "Add multiple folders and connect multiple sharing browsers"
+            "Browse shared folders and subfolders with your TV remote",
+            "Share from multiple phones, tablets or computers"
           ]
         },
         {
           "icon": "🖼️",
           "title": "Photos Worth a Bigger Screen",
           "bullets": [
-            "View compatible photos full screen with zoom, pan and rotation",
-            "Start a slideshow with pause/play and adjustable timing"
+            "View photos full screen or start a slideshow",
+            "Zoom, pan or rotate photos where supported"
           ]
         },
         {
@@ -126,8 +126,8 @@
           "icon": "🎬",
           "title": "Movie Night, Made Simple",
           "bullets": [
-            "Play compatible videos with seeking and resume when saved progress is available",
-            "Choose supported subtitles or alternate audio tracks when available; format support varies by platform"
+            "Seek or resume playback where supported",
+            "Use subtitles and alternate audio tracks when supported by your device and file"
           ]
         },
         {
@@ -143,7 +143,7 @@
           "title": "Made for the TV Remote",
           "bullets": [
             "Browse and control playback with D-pad, OK and Back",
-            "Google TV / Android TV interface and sharing page available in 16 languages"
+            "The Android TV and Google TV app and its sharing page support 16 languages"
           ]
         }
       ]
@@ -177,20 +177,16 @@
       "title": "Frequently Asked Questions",
       "items": [
         {
-          "q": "Which TV platforms can I use?",
-          "a": "Choose the Roku app for Roku devices, the Google Play app for Google TV / Android TV, or the Amazon Appstore app for supported Amazon devices. Phones, tablets and computers act as sharing devices through a compatible browser."
+          "q": "Which TV platforms does FolderCast support?",
+          "a": "Get FolderCast on Google Play for Android TV and Google TV, on the Amazon Appstore for compatible Fire TV devices, or add it as a Roku channel. For Fire TV, check the store listing for your model."
         },
         {
-          "q": "Do I need a media server like Plex or Jellyfin?",
-          "a": "No. FolderCast does not require you to install or configure separate media-server software. Open the connection page in a compatible browser on your phone, tablet or computer and select what you want to share. Keep that browser page open and its device awake and reachable while using its media on TV."
-        },
-        {
-          "q": "Do I need to install an app on my phone or computer?",
-          "a": "No separate FolderCast companion app is needed. Use a compatible web browser to connect and choose your files or folders."
+          "q": "Do I need a media server or companion app?",
+          "a": "Install FolderCast on your TV. On your phone, tablet or computer, all you need is a compatible browser to choose and share your media."
         },
         {
           "q": "How do I connect FolderCast to my TV?",
-          "a": "Open FolderCast on your TV, scan the QR code or enter the displayed address in a compatible browser on your phone, tablet or computer, then select files or folders. Use the same trusted local network; guest-network isolation can prevent connection. Folder selection depends on your browser and device."
+          "a": "Connect your TV and sharing device to the same local network. Open FolderCast on your TV, then scan the QR code or enter the displayed address in your browser. Choose files or folders and keep the sharing page open. Folder selection depends on your browser."
         },
         {
           "q": "Can I share multiple folders or connect more than one device?",
@@ -198,23 +194,19 @@
         },
         {
           "q": "Does FolderCast work without internet?",
-          "a": "Local media sharing uses your local network and does not require a FolderCast cloud library or login. Your TV and sharing device must be able to reach each other. Keep the sharing page open and its device available. Internet access may still be required for installation, purchases, entitlement checks, hosted help and other online services."
+          "a": "Sharing and playback use your local network without a FolderCast account or cloud library. Internet access may still be needed for installation, purchases, subscription checks and online help."
         },
         {
           "q": "Is FolderCast free?",
-          "a": "FolderCast includes limited free access. On Google TV / Android TV, the first 5 folders and first 20 playable media entries in each listing scope are accessible in filename order. Photos, videos and music share the same 20-entry allowance; loading more pages does not reset it. Subtitles have a separate 20-minute elapsed-time allowance after becoming available in a player session. Where store subscriptions are available, upgrading removes these app-level limits. Check your platform’s in-app offer for its current limits, plans and prices; do not assume a purchase transfers between stores."
+          "a": "FolderCast offers free access with limits. Where available, an optional subscription unlocks more of your shared library. Check the app on your TV for current limits, plans and prices."
         },
         {
-          "q": "Which media and subtitle formats can I share?",
-          "a": "Playback depends on the sharing browser, TV and file codec. On Google TV / Android TV, recognized files include JPG/PNG/WebP photos, MP4/MOV/MKV videos and MP3/M4A/FLAC audio, but a recognized extension does not guarantee playback. Share SRT, VTT or TTML subtitle files alongside the video. Embedded subtitles and alternate audio depend on the media and player; support can differ on Roku."
+          "q": "Which media and subtitle formats can I play?",
+          "a": "Format support depends on your TV and the file’s codec. MP4 with H.264 video and AAC audio is a good starting point. Android TV and Google TV support external SRT, VTT and TTML subtitles. Subtitle and audio track options can vary by platform and file."
         },
         {
-          "q": "What extra viewing controls are available on Google TV / Android TV?",
-          "a": "Use photo zoom, pan, 90-degree rotation and screen-width or screen-height fitting. Run a slideshow with a 2–10 second delay. Videos offer seeking, manual rotation and resume when eligible progress exists for the same shared source. The TV interface and browser sharing page cover 16 languages."
-        },
-        {
-          "q": "Does FolderCast mirror my screen or keep a permanent copy on the TV?",
-          "a": "FolderCast plays selected personal media shared through your browser. It does not mirror your screen or cast arbitrary websites. Keep the sharing page open and its files available; this workflow does not import a permanent media library onto the TV. Removing a share does not delete the originals."
+          "q": "Does FolderCast mirror my screen or copy my files?",
+          "a": "FolderCast plays only the media you select in your browser. It does not mirror your screen or create a permanent library on the TV. Removing a share leaves your original files in place."
         }
       ]
     }
@@ -274,13 +266,7 @@
         "src": "images/screenshots/ss013.jpg",
         "alt": "FolderCast screenshot 13"
       }
-    ],
-    "video": {
-      "sectionId": "demo",
-      "title": "See FolderCast on Roku TV",
-      "youtubeEmbedUrl": "",
-      "iframeTitle": "FolderCast Roku TV Demo"
-    }
+    ]
   },
   "sections": {
     "howItWorks": {
@@ -304,30 +290,30 @@
       ]
     },
     "features": {
-      "title": "All Your Media. None of the Server Setup.",
+      "title": "Browse and Play Your Media",
       "cards": [
         {
           "icon": "📱",
           "title": "A Browser Is All You Need",
           "bullets": [
             "Scan the QR code or enter the address shown on your TV",
-            "Choose files or folders in a compatible phone, tablet or computer browser; folder selection depends on browser support"
+            "Choose files or folders in a compatible browser on your phone, tablet or computer"
           ]
         },
         {
           "icon": "📁",
-          "title": "Your Folders. Not Another Library.",
+          "title": "Browse Your Own Folders",
           "bullets": [
-            "Browse shared roots and nested folders with your TV remote",
-            "Add multiple folders and connect multiple sharing browsers"
+            "Browse shared folders and subfolders with your TV remote",
+            "Share from multiple phones, tablets or computers"
           ]
         },
         {
           "icon": "🖼️",
           "title": "Photos Worth a Bigger Screen",
           "bullets": [
-            "View compatible photos full screen with zoom, pan and rotation",
-            "Start a slideshow with pause/play and adjustable timing"
+            "View photos full screen or start a slideshow",
+            "Zoom, pan or rotate photos where supported"
           ]
         },
         {
@@ -342,8 +328,8 @@
           "icon": "🎬",
           "title": "Movie Night, Made Simple",
           "bullets": [
-            "Play compatible videos with seeking and resume when saved progress is available",
-            "Choose supported subtitles or alternate audio tracks when available; format support varies by platform"
+            "Seek or resume playback where supported",
+            "Use subtitles and alternate audio tracks when supported by your device and file"
           ]
         },
         {
@@ -359,7 +345,7 @@
           "title": "Made for the TV Remote",
           "bullets": [
             "Browse and control playback with D-pad, OK and Back",
-            "Google TV / Android TV interface and sharing page available in 16 languages"
+            "The Android TV and Google TV app and its sharing page support 16 languages"
           ]
         }
       ]
@@ -393,20 +379,16 @@
       "title": "Frequently Asked Questions",
       "items": [
         {
-          "q": "Which TV platforms can I use?",
-          "a": "Choose the Roku app for Roku devices, the Google Play app for Google TV / Android TV, or the Amazon Appstore app for supported Amazon devices. Phones, tablets and computers act as sharing devices through a compatible browser."
+          "q": "Which TV platforms does FolderCast support?",
+          "a": "Get FolderCast on Google Play for Android TV and Google TV, on the Amazon Appstore for compatible Fire TV devices, or add it as a Roku channel. For Fire TV, check the store listing for your model."
         },
         {
-          "q": "Do I need a media server like Plex or Jellyfin?",
-          "a": "No. FolderCast does not require you to install or configure separate media-server software. Open the connection page in a compatible browser on your phone, tablet or computer and select what you want to share. Keep that browser page open and its device awake and reachable while using its media on TV."
-        },
-        {
-          "q": "Do I need to install an app on my phone or computer?",
-          "a": "No separate FolderCast companion app is needed. Use a compatible web browser to connect and choose your files or folders."
+          "q": "Do I need a media server or companion app?",
+          "a": "Install FolderCast on your TV. On your phone, tablet or computer, all you need is a compatible browser to choose and share your media."
         },
         {
           "q": "How do I connect FolderCast to my TV?",
-          "a": "Open FolderCast on your TV, scan the QR code or enter the displayed address in a compatible browser on your phone, tablet or computer, then select files or folders. Use the same trusted local network; guest-network isolation can prevent connection. Folder selection depends on your browser and device."
+          "a": "Connect your TV and sharing device to the same local network. Open FolderCast on your TV, then scan the QR code or enter the displayed address in your browser. Choose files or folders and keep the sharing page open. Folder selection depends on your browser."
         },
         {
           "q": "Can I share multiple folders or connect more than one device?",
@@ -414,33 +396,29 @@
         },
         {
           "q": "Does FolderCast work without internet?",
-          "a": "Local media sharing uses your local network and does not require a FolderCast cloud library or login. Your TV and sharing device must be able to reach each other. Keep the sharing page open and its device available. Internet access may still be required for installation, purchases, entitlement checks, hosted help and other online services."
+          "a": "Sharing and playback use your local network without a FolderCast account or cloud library. Internet access may still be needed for installation, purchases, subscription checks and online help."
         },
         {
           "q": "Is FolderCast free?",
-          "a": "FolderCast includes limited free access. On Google TV / Android TV, the first 5 folders and first 20 playable media entries in each listing scope are accessible in filename order. Photos, videos and music share the same 20-entry allowance; loading more pages does not reset it. Subtitles have a separate 20-minute elapsed-time allowance after becoming available in a player session. Where store subscriptions are available, upgrading removes these app-level limits. Check your platform’s in-app offer for its current limits, plans and prices; do not assume a purchase transfers between stores."
+          "a": "FolderCast offers free access with limits. Where available, an optional subscription unlocks more of your shared library. Check the app on your TV for current limits, plans and prices."
         },
         {
-          "q": "Which media and subtitle formats can I share?",
-          "a": "Playback depends on the sharing browser, TV and file codec. On Google TV / Android TV, recognized files include JPG/PNG/WebP photos, MP4/MOV/MKV videos and MP3/M4A/FLAC audio, but a recognized extension does not guarantee playback. Share SRT, VTT or TTML subtitle files alongside the video. Embedded subtitles and alternate audio depend on the media and player; support can differ on Roku."
+          "q": "Which media and subtitle formats can I play?",
+          "a": "Format support depends on your TV and the file’s codec. MP4 with H.264 video and AAC audio is a good starting point. Android TV and Google TV support external SRT, VTT and TTML subtitles. Subtitle and audio track options can vary by platform and file."
         },
         {
-          "q": "What extra viewing controls are available on Google TV / Android TV?",
-          "a": "Use photo zoom, pan, 90-degree rotation and screen-width or screen-height fitting. Run a slideshow with a 2–10 second delay. Videos offer seeking, manual rotation and resume when eligible progress exists for the same shared source. The TV interface and browser sharing page cover 16 languages."
-        },
-        {
-          "q": "Does FolderCast mirror my screen or keep a permanent copy on the TV?",
-          "a": "FolderCast plays selected personal media shared through your browser. It does not mirror your screen or cast arbitrary websites. Keep the sharing page open and its files available; this workflow does not import a permanent media library onto the TV. Removing a share does not delete the originals."
+          "q": "Does FolderCast mirror my screen or copy my files?",
+          "a": "FolderCast plays only the media you select in your browser. It does not mirror your screen or create a permanent library on the TV. Removing a share leaves your original files in place."
         }
       ]
     },
     "cta": {
-      "title": "Your Folders Deserve the Big Screen",
-      "text": "Get FolderCast from the Roku Store, Google Play, or the Amazon Appstore. Share selected media from your browser over your local network.",
+      "title": "Get FolderCast for Your TV",
+      "text": "Use Google Play for Android TV and Google TV, the Amazon Appstore for compatible Fire TV devices, or Roku to add the channel.",
       "buttons": [
         {
           "type": "roku",
-          "label": "Get Roku App",
+          "label": "Get it for Roku",
           "url": "https://my.roku.com/account/add?channel=foldercast",
           "style": "primary"
         },
@@ -452,7 +430,7 @@
         },
         {
           "type": "amazon",
-          "label": "Get it on Amazon Appstore",
+          "label": "Get it for Fire TV",
           "url": "https://www.amazon.com/dp/B0HTKD27KX/",
           "style": "primary"
         }
@@ -463,7 +441,7 @@
     "brand": {
       "logo": "images/app_icon.png",
       "name": "FolderCast",
-      "about": "FolderCast brings your chosen photos, music and compatible videos from a browser to Roku or Google TV / Android TV, without separate media-server software or a sender app. Also available on the Amazon Appstore."
+      "about": "Share photos, music and videos from your browser to your TV over your local network."
     },
     "social": [
       {
@@ -476,14 +454,6 @@
       {
         "title": "Quick Links",
         "links": [
-          {
-            "label": "How It Works",
-            "url": "#how-it-works"
-          },
-          {
-            "label": "Features",
-            "url": "#features"
-          },
           {
             "label": "FAQ",
             "url": "#faq"
@@ -503,6 +473,14 @@
           {
             "label": "Roku Privacy Policy",
             "url": "roku/privacy.html"
+          },
+          {
+            "label": "Fire TV (Vega OS) Terms & Conditions",
+            "url": "vega/terms.html"
+          },
+          {
+            "label": "Fire TV (Vega OS) Privacy Policy",
+            "url": "vega/privacy.html"
           }
         ]
       },
@@ -512,13 +490,8 @@
           {
             "label": "Email Support",
             "url": "mailto:deepakpk009@yahoo.in"
-          },
-          {
-            "label": "FAQ",
-            "url": "#faq"
           }
-        ],
-        "extraHtml": "<p style=\"margin-top: 15px;\"><strong style=\"color: var(--primary-green);\">Email</strong><br><a href=\"mailto:deepakpk009@yahoo.in\">deepakpk009@yahoo.in</a></p>"
+        ]
       },
       {
         "title": "More Apps",
@@ -545,7 +518,7 @@
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
       "name": "FolderCast",
-      "operatingSystem": "Roku OS, Android TV, Google TV",
+      "operatingSystem": "Android TV, Google TV, Vega OS (Amazon Fire TV), Roku OS",
       "applicationCategory": "MultimediaApplication",
       "offers": {
         "@type": "Offer",
@@ -561,7 +534,7 @@
         "@type": "Organization",
         "name": "Deepak PK"
       },
-      "description": "Browse photos, music and compatible videos from your phone, tablet or computer on Roku or Google TV / Android TV. No separate media server or sender app. Also available on the Amazon Appstore."
+      "description": "Play photos, music and videos from your browser on Android TV, Google TV, Amazon Fire TV or Roku. No separate media server or companion app needed."
     },
     "organization": {
       "@context": "https://schema.org",

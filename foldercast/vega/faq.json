@@ -133,11 +133,11 @@
   },
   {
     "title": "What subscription plans are available?",
-    "content": "The Subscriptions screen on Fire TV shows the plans and current prices available to you."
+    "content": "Open Subscribe on Fire TV to see the plans and current prices available to you."
   },
   {
     "title": "How do I subscribe or restore a purchase?",
-    "content": "If your version of FolderCast has a Subscriptions menu, open it and choose a plan. You can also select Subscribe Now when you reach a free limit. Follow the Amazon Appstore prompts. To restore an active subscription, use the same Amazon account on your Fire TV, then open Subscriptions and select Restore purchases."
+    "content": "Open Subscribe and choose a plan, or select Subscribe Now when you reach a free limit. Follow the Amazon Appstore prompts. If you already subscribe, use the same Amazon account on your Fire TV and open FolderCast. The app checks for your subscription automatically. Use Manage Subscription in the menu to find the Amazon account page."
   },
   {
     "title": "Does FolderCast upload my media to a cloud library?",

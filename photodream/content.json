@@ -169,6 +169,7 @@
   },
 
   "media": {
+    "screenshotOrientation": "landscape",
     "screenshots": [
       {
         "src": "images/screenshots/ss01.jpg",

@@ -1,0 +1,9 @@
+/* Keep the standard browser height. A zooming host can opt in to compensation. */
+.viewport-fit {
+  height: 100vh;
+}
+
+html[style*="--hosted-page-zoom"] .viewport-fit {
+  height: auto;
+  min-height: calc(100vh / var(--hosted-page-zoom));
+}
